@@ -8,3 +8,8 @@
 | Aishwarya G| 255 | 01FE21BBT015| 01SEM 'B'| 
 
  **Project Name** : **Dirt Seperator**
+
+## Ideas
+
+|Sl NO|Project/Idea|Function/work|Components|Mechanism/Principle|Link/cit|Team member,roll no& name|
+|-----|-----------|--------------|----------|---------------|-------------|------------------| 
