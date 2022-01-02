@@ -11,5 +11,9 @@
 
 ## Ideas
 
-|Sl NO|Project/Idea|Function/work|Components|Mechanism/Principle|Link/cit|Team member,roll no& name|
+|Sl NO|Project/Idea|Functions/work|Components|Mechanism/Principle|Link/site|Team member,roll no& name|
 |-----|-----------|--------------|----------|---------------|-------------|------------------| 
+|01|
+|02|
+|03|
+|04|
