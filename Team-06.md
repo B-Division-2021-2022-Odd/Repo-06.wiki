@@ -13,7 +13,4 @@
 
 |Sl NO|Project/Idea|Functions/work|Components|Mechanism/Principle|Link/site|Team member,roll no& name|
 |-----|-----------|--------------|----------|---------------|-------------|------------------| 
-|01|
-|02|
-|03|
-|04|
+|01|Sand filter and Seperating Machine| Automatic filtering, Fast Filtering of stones and wastes from sand |Shaft,Motor,Mounts,Mesh,Connecting Rod,Supporting Frames| The machine Works on the principle of rotary motion which is responsible for the agitation(shaking) of the sand leading to the seperation of coarse particle from the required particle|https://youtu.be/K_2YPatQDMo|Abdul Aziz , 244|
