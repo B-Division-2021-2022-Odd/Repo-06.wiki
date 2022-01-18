@@ -27,11 +27,11 @@ Table 02 : Observations
 
 | SL NO  | Observation from surveys| Requirements|
 |--------|-------------------------|------------|
-|01|
-|02|
-|03|
-|04|
-|05|
+|01|Weight of the machine|It should be light weighted|
+|02|cost|It should be built with minimum budget|
+|03|No of operation|The machine should work continuously for 2 hours|
+|04|Material|The material should be light weighted|
+|05|Filtered product|The filtered product should be 250gms|
 
 ### 1.3 IDENTIFYING CLIENT'S CONSTRAINTS
 |SL NO | Constraints|
