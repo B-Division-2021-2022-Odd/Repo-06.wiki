@@ -56,8 +56,8 @@ Table 02 : Observations
 |------|---------|
 |01| Alter Speed of the Machine|
 |02| Indication when the process is completed|
-
-
+|03| Check the sand avalibility|
+|04| Indicate the filtered sand|
 
 
 
