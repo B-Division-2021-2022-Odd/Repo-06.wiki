@@ -8,7 +8,7 @@
 |SL NO| Questions | Answers | Objective/Function/Constraint |
 |-----|-----------|--------|-------------------------------|
 |01|The product should be fully or partially automatic |Semi-Automatic | Constraint |
-|02|What is the total budget| Rs3500/-|
+|02|What is the total budget| Rs3500/-|Constraint|
 |03|What should be the size of the product?| 1ft * 1ft * 1ft|Constraint|
 |04|Total time required for completion of product?|within 3 months |Constraint|
 |05|What type of dirt separator do you want | sand and pebbles |Objective|
