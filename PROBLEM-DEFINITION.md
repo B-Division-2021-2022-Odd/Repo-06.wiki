@@ -27,7 +27,7 @@ Table 02 : Observations
 |04|
 |05|
 
-### 1.3 Identifying Client's Constraints
+### 1.3 IDENTIFYING CLIENT'S CONSTRAINTS
 |SL NO | Constraints|
 |------|-----------|
 |01| Machine should be semi-Automatic |
@@ -38,14 +38,14 @@ Table 02 : Observations
 |06|The material used should be commercial|
 |07|The machine should work continuously for 2hrs |
 
-### 1.4 Identifying Objectives
+### 1.4 IDENTIFYING OBJECTIVES
 |SLNO| Objectives|
 |------|------------|
 |01| The Separator Should separate sand and pebbles|
 |02| 250 gms of dirt should be separated from the given material|
 |03| The product should be user friendly|
 
-### 1.5 Establish Functions 
+### 1.5 IDENTIFY FUNCTIONS
 |SL NO | Functions|
 |------|---------|
 |01| Alter Speed of the Machine|
