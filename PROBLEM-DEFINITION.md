@@ -1,6 +1,6 @@
 ### Need Statement
 
-
+The Separator should be Semi-Automatic with the size of 1ft * 1ft * 1ft . The machine should separate sand as well as pebbles. Once the process is complete their should be an Indication (ex. ALARM). The product should be user friendly.
 
 
 
