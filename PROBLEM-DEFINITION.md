@@ -59,6 +59,8 @@ Table 02 : Observations
 |03| Check the sand avalibility|
 |04| Indicate the filtered sand|
 
+### Problem definition version 1.5:
+The product should be semi-automatic.The total budget of the product should be ₹3500.The size of the product should be 1ft1ft1ft.The time require to complete the product is 3 month.The machine should seperate sand as well as pebbles.The quantity of the dirt seprated should be 250gm as well as the quantity of the filtered should be 250gm.Once the process is completed the machine should be alarmed and the machine should be light weighted machine should work for 2hr continuously.The product should be user friendly.
 
 
 
