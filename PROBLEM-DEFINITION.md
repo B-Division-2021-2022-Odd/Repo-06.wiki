@@ -36,27 +36,27 @@ Table 02 : Observations
 ### 1.3 IDENTIFYING CLIENT'S CONSTRAINTS
 |SL NO | Constraints|
 |------|-----------|
-|01| Machine should be semi-Automatic |
-|02|The Size of the product should be 1ft * 1ft * 1ft |
-|03|The time required for completion of product is 3months|
-|04|The storage unit of the filtered unit should be 250gms|
-|05|Alter the speed of the machine|
-|06|The material used should be commercial|
-|07|The machine should work continuously for 2hrs |
+|01|The Size of the product should be 1ft * 1ft * 1ft |
+|02|The time required for completion of product is 3months|
+|03|The storage unit of the filtered unit should be 250gms|
+|04|Alter the speed of the machine|
+|05|The machine should work continuously for 2hrs |
+|06|250gms of dirt should be separated from given material|
 
 ### 1.4 IDENTIFYING OBJECTIVES
 |SLNO| Objectives|
 |------|------------|
-|01| The Separator Should separate sand and pebbles|
-|02| 250 gms of dirt should be separated from the given material|
+|01| The Product should be semi-Automatic|
+|02| The Separator Should separate sand and pebbles|
 |03| The product should be user friendly|
+|04| The material used should be commercial|
 
 ### 1.5 IDENTIFY FUNCTIONS
 |SL NO | Functions|
 |------|---------|
-|01| Alter Speed of the Machine|
+|01| Alter the Speed of Machine|
 |02| Indication when the process is completed|
-|03| Check the sand avalibility|
+|03| Check the sand Availability|
 |04| Indicate the filtered sand|
 
 ### Problem definition version 1.5:
