@@ -1,4 +1,4 @@
-## Student Info
+## 1 TEAM INFORMATION
 | Name | Roll No |USN| Class| Contact No| Email Id|
 |------|---------|-----|------|---------|---------|
 | Abdul Aziz | 244 | 01FE21BME044 | 01SEM 'B' |9019053254|01fe21bme044@kletech.ac.in| 
