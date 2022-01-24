@@ -4,7 +4,7 @@ The Separator should be Semi-Automatic with the size of 1ft * 1ft * 1ft . The ma
 
 
 
-### 1.1 QUESTIONS AND ANSWERS
+### 3.1 QUESTIONS AND ANSWERS
 |SL NO| Questions | Answers | Objective/Function/Constraint |
 |-----|-----------|--------|-------------------------------|
 |01|The product should be fully or partially automatic |Semi-Automatic | Objective |
@@ -22,7 +22,7 @@ The Separator should be Semi-Automatic with the size of 1ft * 1ft * 1ft . The ma
 |13|The product should be heavy use or normal| User Friendly| Objective|
 
 
-### 1.2 BASIC SURVEY AND REQUIREMENTS
+### 3.2 BASIC SURVEY AND REQUIREMENTS
 Table 02 : Observations
 
 | SL NO  | Observation from surveys| Requirements|
@@ -33,7 +33,7 @@ Table 02 : Observations
 |04|Material|The material should be light weighted|
 |05|Filtered product|The filtered product should be 250gms|
 
-### 1.3 IDENTIFYING CLIENT'S CONSTRAINTS
+### 3.3 IDENTIFYING CLIENT'S CONSTARINTS
 |SL NO | Constraints|
 |------|-----------|
 |01|The Size of the product should be 1ft * 1ft * 1ft |
@@ -59,7 +59,7 @@ Table 02 : Observations
 |03| Check the sand Availability|
 |04| Indicate the filtered sand|
 
-### PROBLEM DEFINITON VERSION 1.5:
+### PROBLEM DEFINITON VERSION 1.3:
 The product should be semi-automatic .The total budget of the product should be ₹3500.The size of the product should be 1ft1ft1ft.The time require to complete the product is 3 months .The machine should separate sand as well as pebbles .The quantity of the dirt separated should be 250gms as well as the quantity of the filtered should be 250gms.Once the process is completed the machine should be alarmed and the machine should be light weighted machine should work for 2hrs continuously .The product should be user friendly.
 
 
