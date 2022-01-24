@@ -38,6 +38,7 @@ Table 02 : Observations
 |------|------------|
 |01| The Product should be semi-Automatic|
 |02| The Separator Should separate sand and pebbles|
+|03| The alarm sound|
 |03| The product should be user friendly|
 |04| The material used should be commercial|
 
