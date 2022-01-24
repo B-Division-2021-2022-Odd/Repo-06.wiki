@@ -12,7 +12,7 @@ The design should be Semi-Automatic with the size of 1ft * 1ft * 1ft . The machi
 |03|What should be the size of the product?| 1ft * 1ft * 1ft|Constraint|
 |04|Total time required for completion of product?|within 3 months |Constraint|
 |05|What type of dirt separator do you want | sand and pebbles |Objective|
-|06|HOw much quantity of dirt should be separated from given material|250gms|Constraint|
+|06|How much quantity of dirt should be separated from given material|250gms|Constraint|
 |07|How much should be the storage unit for the filtered product | 250gms|Constraint|
 |08|Do You need an indication once the process is done| Yes| Objective|
 |09|What should be the weight of the machine| Light Weight| Constraint|
@@ -54,6 +54,7 @@ Design should be semi-Automatic. The design should seperate sand as well as pebb
 |04|The storage unit of the filtered unit should be 250gms|
 |05|The machine should work continuously for 2hrs |
 |06|250gms of dirt should be separated from given material|
+|07|The design is light weighted|
 
 ### PROBLEM DEFINATION VERSION 1.2
 Design a semi-automatic sand filterating .The total budget of the product should be ₹3500.The size of the design should be 1ft*1ft*1ft.The time require to complete design is 3 months .The machine should separate sand as well as pebbles .The quantity of the dirt separated should be 250gms as well as the quantity of the filtered should be 250gms
