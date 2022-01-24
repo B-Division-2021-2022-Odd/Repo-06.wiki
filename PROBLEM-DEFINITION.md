@@ -33,16 +33,6 @@ Table 02 : Observations
 |04|Material|The material should be light weighted|
 |05|Filtered product|The filtered product should be 250gms|
 
-### 3.4 IDENTIFYING CLIENT'S CONSTARINTS
-|SL NO | Constraints|
-|------|-----------|
-|01|The Size of the product should be 1ft * 1ft * 1ft |
-|02|The time required for completion of product is 3months|
-|03|The storage unit of the filtered unit should be 250gms|
-|04|Alter the speed of the machine|
-|05|The machine should work continuously for 2hrs |
-|06|250gms of dirt should be separated from given material|
-
 ### 3.3 IDENTIFYING OBJECTIVES
 |SLNO| Objectives|
 |------|------------|
@@ -50,6 +40,21 @@ Table 02 : Observations
 |02| The Separator Should separate sand and pebbles|
 |03| The product should be user friendly|
 |04| The material used should be commercial|
+
+### PROBLEM DEFINATION VERSION 1.1
+Design should be semi-Automatic. The design should seperate sand as well as pebble. The design should be user friendly and the material used should be commercial. 
+
+### 3.4 IDENTIFYING CLIENT'S CONSTARINTS
+|SL NO | Constraints|
+|------|-----------|
+|01|The Size of the product should be 1ft * 1ft * 1ft |
+|02|The time required for completion of product is 3months|
+|03|The storage unit of the filtered unit should be 250gms|
+|04|The machine should work continuously for 2hrs |
+|05|250gms of dirt should be separated from given material|
+
+### PROBLEM DEFINATION VERSION 1.2
+Design a semi-automatic sand filterating .The total budget of the product should be ₹3500.The size of the design should be 1ft*1ft*1ft.The time require to complete design is 3 months .The machine should separate sand as well as pebbles .The quantity of the dirt separated should be 250gms as well as the quantity of the filtered should be 250gms
 
 ### 3.5 ESTABLISHING FUNCTIONS
 |SL NO | Functions|
