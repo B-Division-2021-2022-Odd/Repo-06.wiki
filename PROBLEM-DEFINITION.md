@@ -1,6 +1,6 @@
 ### Need Statement
 
-The Separator should be Semi-Automatic with the size of 1ft * 1ft * 1ft . The machine should separate sand as well as pebbles. Once the process is complete their should be an Indication (ex. ALARM). The product should be user friendly.
+The design should be Semi-Automatic with the size of 1ft * 1ft * 1ft . The machine should separate sand as well as pebbles. Once the process is complete their should be an Indication (ex. ALARM). The design should be user friendly.
 
 
 
@@ -33,7 +33,7 @@ Table 02 : Observations
 |04|Material|The material should be light weighted|
 |05|Filtered product|The filtered product should be 250gms|
 
-### 3.3 IDENTIFYING CLIENT'S CONSTARINTS
+### 3.4 IDENTIFYING CLIENT'S CONSTARINTS
 |SL NO | Constraints|
 |------|-----------|
 |01|The Size of the product should be 1ft * 1ft * 1ft |
@@ -43,7 +43,7 @@ Table 02 : Observations
 |05|The machine should work continuously for 2hrs |
 |06|250gms of dirt should be separated from given material|
 
-### 1.4 IDENTIFYING OBJECTIVES
+### 3.3 IDENTIFYING OBJECTIVES
 |SLNO| Objectives|
 |------|------------|
 |01| The Product should be semi-Automatic|
@@ -51,7 +51,7 @@ Table 02 : Observations
 |03| The product should be user friendly|
 |04| The material used should be commercial|
 
-### 1.5 IDENTIFY FUNCTIONS
+### 3.5 ESTABLISHING FUNCTIONS
 |SL NO | Functions|
 |------|---------|
 |01| Alter the Speed of Machine|
@@ -60,7 +60,7 @@ Table 02 : Observations
 |04| Indicate the filtered sand|
 
 ### PROBLEM DEFINITON VERSION 1.3:
-The product should be semi-automatic .The total budget of the product should be ₹3500.The size of the product should be 1ft1ft1ft.The time require to complete the product is 3 months .The machine should separate sand as well as pebbles .The quantity of the dirt separated should be 250gms as well as the quantity of the filtered should be 250gms.Once the process is completed the machine should be alarmed and the machine should be light weighted machine should work for 2hrs continuously .The product should be user friendly.
+Design a semi-automatic sand filterating .The total budget of the product should be ₹3500.The size of the design should be 1ft*1ft*1ft.The time require to complete design is 3 months .The machine should separate sand as well as pebbles .The quantity of the dirt separated should be 250gms as well as the quantity of the filtered should be 250gms.Once the process is completed the machine should be alarmed and the machine should be light weighted and machine should work for 2hrs continuously .The design should be user friendly.
 
 
 
