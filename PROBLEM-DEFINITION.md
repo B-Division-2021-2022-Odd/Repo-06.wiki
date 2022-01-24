@@ -22,6 +22,7 @@ The design should be Semi-Automatic with the size of 1ft * 1ft * 1ft . The machi
 |13|The product should be heavy use or normal| User Friendly| Objective|
 |14|Seperate container for filtered sand| Yes| Function|
 |15|ON/OFF Switching button| Yes| Function|
+|16|Seperate collector for pebbles| Yes| Function|
 
 
 ### 3.2 BASIC SURVEY AND REQUIREMENTS
