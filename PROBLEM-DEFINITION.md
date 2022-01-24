@@ -20,6 +20,7 @@ The design should be Semi-Automatic with the size of 1ft * 1ft * 1ft . The machi
 |11|How many hours do you need the machine to work| 2hr| Constraint|
 |12|Which type of material do you prefer| commercial| Objective|
 |13|The product should be heavy use or normal| User Friendly| Objective|
+|14|Collect the filtered sand|
 
 
 ### 3.2 BASIC SURVEY AND REQUIREMENTS
@@ -62,10 +63,11 @@ Design a semi-automatic sand filterating .The total budget of the product should
 ### 3.5 ESTABLISHING FUNCTIONS
 |SL NO | Functions|
 |------|---------|
-|01| Alter the Speed of Machine|
+|01| Sand and pebble seperating machine|
 |02| Indication when the process is completed|
 |03| Check the sand Availability|
 |04| Indicate the filtered sand|
+|05| Collect the filtered sand|
 
 ### PROBLEM DEFINITON VERSION 1.3:
 Design a semi-automatic sand filterating .The total budget of the product should be ₹3500.The size of the design should be 1ft*1ft*1ft.The time require to complete design is 3 months .The machine should separate sand as well as pebbles .The quantity of the dirt separated should be 250gms as well as the quantity of the filtered should be 250gms.Once the process is completed the machine should be alarmed and the machine should be light weighted and machine should work for 2hrs continuously .The design should be user friendly.
